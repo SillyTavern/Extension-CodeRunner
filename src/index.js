@@ -56,7 +56,7 @@ function addExecuteButton(block, language) {
     button.title = 'Run code';
     button.classList.add('code-runner-button', 'fa-solid', 'fa-play');
     button.addEventListener('click', () => {
-        if (language === 'javascript') {
+        if (language === 'javascript' || language === 'js') {
             runJavaScriptCode(block);
         }
         if (language === 'stscript') {
